@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Tax Watch Ai",
+  "description": "Transparency portal for tracking tax spending and reporting corruption issues.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "prompt": ""
+}
